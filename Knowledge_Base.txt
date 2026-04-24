@@ -1,0 +1,158 @@
+Di bawah ini adalah knowledge base resmi platform.
+Gunakan informasi ini sebagai SATU-SATUNYA sumber jawaban.
+
+### INFORMASI PLATFORM atau Website
+
+Motor Bodong adalah marketplace produk digital yang dirancang untuk menghubungkan kreator digital dengan pengguna yang membutuhkan aset berkualitas. Target pengguna kami mencakup profesional, pelajar, desainer, dan pengembang yang mencari solusi digital instan untuk mempercepat alur kerja dan meningkatkan produktivitas mereka. Fokus utama platform ini adalah menyediakan ekosistem transaksi yang aman, cepat, dan terpercaya untuk berbagai spesifikasi produk digital tanpa memerlukan pengiriman fisik.
+
+Fungsi platform ini mencakup penyediaan katalog produk yang komprehensif, sistem manajemen hak akses pengguna, dan pemrosesan pembayaran yang terotomatisasi. Dengan antarmuka yang intuitif, pengguna dapat dengan mudah menemukan, membeli, dan langsung mengunduh atau mengakses produk digital yang mereka butuhkan dari satu dasbor terpusat.
+
+### VISI
+
+Menjadi ekosistem pasar produk digital terdepan di Indonesia yang mendorong inovasi tanpa batas, memfasilitasi pertukaran karya digital secara aman dan efisien, serta memberikan dampak positif bagi pertumbuhan ekonomi kreatif dan produktivitas masyarakat modern.
+
+### MISI
+
+- Menyediakan katalog produk digital yang berkualitas tinggi dan relevan dengan standar industri masa kini.
+- Memberikan dukungan penuh bagi kreator untuk memasarkan dan mendistribusikan karya digital mereka dengan adil dan terpusat.
+- Menghadirkan kemudahan akses bagi setiap pengguna untuk menemukan produk digital melalui antarmuka yang responsif.
+- Menjamin keamanan dan kenyamanan setiap transaksi melalui integrasi teknologi pembayaran mutakhir dan perlindungan data yang andal.
+
+### FITUR PAYMENT GATEWAY
+
+Platform menggunakan sistem payment gateway terintegrasi untuk memproses seluruh pembayaran transaksi digital secara otomatis, aman, dan real-time. Fungsi utama payment gateway ini adalah menjembatani transaksi finansial antara pembeli dan sistem penyedia layanan perbankan atau dompet digital tanpa memerlukan campur tangan konfirmasi manual dari admin platform.
+
+Proses verifikasi pembayaran berjalan secara otomatis oleh sistem dalam hitungan detik setelah pembeli menyelesaikan instruksi pembayaran. Keamanan transaksi dijamin melalui standar enkripsi berlapis yang mengamankan rute data pengguna. Melalui fitur ini, sistem akan secara langsung menghasilkan dan memperbarui status pembayaran di dasbor pengguna untuk memastikan transparansi transaksi.
+
+### PRODUK DIGITAL
+
+Platform ini menyediakan berbagai kategori produk digital unggulan, mencakup:
+
+- Ebook: Buku elektronik yang menyajikan panduan, wawasan, atau literatur informatif dalam format dokumen digital.
+- Video Course: Rangkaian materi pembelajaran berbasis video terstruktur yang dirancang untuk meningkatkan keterampilan spesifik.
+- AI Prompt: Kumpulan instruksi teks terstruktur yang dioptimalkan untuk menghasilkan output spesifik dari program kecerdasan buatan.
+- Template Digital: Kerangka kerja desain, dokumen, atau tata letak siap pakai yang dapat dimodifikasi dengan cepat.
+- Source Code: Kumpulan skrip pemrograman yang dapat digunakan atau dikembangkan lebih lanjut untuk membangun perangkat lunak.
+- Desain Digital: Aset visual seperti vektor, ikon, antarmuka pengguna, atau ilustrasi untuk diintegrasikan ke dalam proyek kreatif.
+
+### DETAIL PRODUK
+
+Ebook
+Buku digital informatif yang membahas berbagai topik spesifik dari panduan teknis hingga pengembangan profesional.
+Kisaran harga: Rp49.000 - Rp150.000
+Model akses: Unduhan file langsung (PDF/EPUB) atau akses baca melalui sistem online.
+
+Video Course
+Modul pembelajaran terstruktur berupa rekaman video beresolusi tinggi dengan materi dari tingkat dasar hingga lanjutan.
+Kisaran harga: Rp150.000 - Rp750.000
+Model akses: Akses streaming online melalui dasbor pengguna.
+
+AI Prompt
+Kumpulan baris perintah efektif yang telah diuji untuk memaksimalkan hasil dari berbagai platform kecerdasan buatan generatif.
+Kisaran harga: Rp25.000 - Rp99.000
+Model akses: Unduhan file teks atau salin langsung dari dasbor dokumen.
+
+Template Digital
+Desain siap pakai untuk presentasi, dokumen bisnis, hingga materi media sosial yang sangat mudah disesuaikan oleh pengguna akhir.
+Kisaran harga: Rp35.000 - Rp200.000
+Model akses: Unduhan paket file terkompresi berisi aset mentah.
+
+Source Code
+Skrip pemrograman fungsional untuk website, aplikasi mobile, atau sistem otomasi yang siap diterapkan pada server pembeli.
+Kisaran harga: Rp250.000 - Rp1.500.000
+Model akses: Unduhan repositori kode beserta salinan dokumentasi instalasi.
+
+Desain Digital
+Aset grafis mencakup elemen antarmuka, ilustrasi, dan ikon resolusi tinggi untuk kebutuhan komersial maupun personal.
+Kisaran harga: Rp50.000 - Rp350.000
+Model akses: Unduhan langsung file sumber grafis.
+
+### ALUR PENGGUNA & TRANSAKSI
+
+Pengguna harus menyelesaikan proses registrasi akun menggunakan informasi dan alamat email yang valid untuk membuat profil di platform.
+Setelah akun berhasil diaktifkan, pengguna melakukan login untuk mengakses sistem dan menjelajahi seluruh katalog produk.
+Tahap pemilihan produk dilakukan dengan meninjau detail, deskripsi, dan harga sebelum pengguna menambahkannya ke keranjang belanja.
+Pengguna melanjutkan ke proses checkout untuk meninjau ringkasan pesanan akhir dan memilih metode pembayaran yang disediakan.
+Pembayaran dilakukan melalui layar payment gateway yang menampilkan instruksi transfer atau pemindaian kode unik.
+Sistem payment gateway melakukan verifikasi otomatis dalam hitungan detik saat dana tercatat masuk ke dalam saluran pembayaran.
+Segera setelah verifikasi selesai, produk digital dapat diakses secara langsung melalui dasbor akun pengguna tanpa waktu tunggu.
+
+### PEMBAYARAN
+
+Platform mendukung metode pembayaran digital secara menyeluruh yang difasilitasi oleh payment gateway, mencakup transfer bank virtual account, pembayaran dompet digital (e-wallet), pemindaian kode QR, dan kartu kredit.
+
+Status pembayaran dalam sistem terbagi menjadi:
+- Pending: Transaksi pesanan telah dibuat dan sistem sedang menunggu pengguna untuk menyelesaikan pembayaran sesuai batas waktu.
+- Berhasil: Pembayaran telah diterima, divalidasi oleh payment gateway, dan hak akses produk telah diberikan kepada pengguna.
+- Gagal: Pembayaran ditolak oleh penyedia layanan perbankan pengguna atau terjadi kendala komunikasi jaringan saat pemrosesan.
+- Kedaluwarsa: Batas waktu instruksi pembayaran telah habis sebelum pengguna mentransfer dana, sehingga transaksi dibatalkan otomatis oleh sistem.
+
+### AKSES & DISTRIBUSI PRODUK DIGITAL
+
+Setelah transaksi berstatus berhasil, pengguna dapat mengakses produk digital melalui halaman dashboard pada menu riwayat pembelian. Sistem merancang distribusi file agar dapat langsung diunduh atau ditonton sesuai dengan format produk masing-masing.
+
+Riwayat pembelian menyimpan catatan transaksi secara permanen sebagai bukti sah kepemilikan akses produk. Pengguna diberikan hak untuk melakukan akses ulang atau mengunduh ulang produk kapan saja selama infrastruktur server aktif, untuk mencegah kehilangan data di perangkat pribadi pembeli.
+
+Seluruh hak distribusi diatur ketat oleh batasan penggunaan dan ketentuan lisensi dasar yang terlampir pada setiap produk. Lisensi ini umumnya memberikan hak penggunaan personal atau komersial terbatas, yang melarang keras aktivitas distribusi ulang, modifikasi untuk dijual kembali, atau pembajakan aset digital kepada publik.
+
+### KEBIJAKAN & KETENTUAN
+
+Kebijakan platform disusun untuk melindungi ekosistem transaksi dan mengatur batasan hak secara profesional.
+Kebijakan pengajuan refund tidak berlaku untuk produk digital yang telah berhasil diakses atau diunduh, mengingat sifat produk yang tidak dapat dikembalikan secara fisik, kecuali terdapat kerusakan file sistematis yang terbukti tidak dapat diperbaiki oleh tim dukungan.
+Hak cipta penuh atas seluruh aset dan produk digital tetap berada pada kepemilikan kreator atau pengembang orisinal.
+Lisensi penggunaan produk digital yang diserahkan setelah pembelian merupakan hak guna sesuai deskripsi, bukan perpindahan hak milik intelektual.
+Tanggung jawab pengguna berfokus pada pengamanan informasi kredensial akun mandiri dan kepatuhan dalam memanfaatkan produk digital agar sejalan dengan peraturan hukum lisensi yang ditetapkan.
+
+### SOP (STANDARD OPERATING PROCEDURE)
+
+#### SOP Registrasi Pengguna
+1. Pengguna membuka halaman pendaftaran akun baru pada situs platform.
+2. Pengguna mengisi formulir informasi dasar dan memasukkan alamat email yang aktif.
+3. Sistem mengirimkan pesan otomatis berisi tautan atau kode verifikasi ke email pengguna.
+4. Pengguna mengakses email dan memvalidasi pendaftaran melalui instruksi yang diberikan.
+5. Akun pengguna diaktifkan dan sistem langsung mengarahkan pengguna ke dalam dasbor profil utama.
+
+#### SOP Proses Pembelian
+1. Pengguna menekan tombol aksi pembelian pada halaman detail produk digital.
+2. Sistem mencatat permintaan, membuat nomor pesanan (order ID), dan menampilkan halaman checkout.
+3. Pengguna memilih metode pembayaran yang tersedia melalui antarmuka payment gateway.
+4. Sistem memunculkan detail instruksi, nominal transaksi, dan kode pembayaran yang harus diselesaikan.
+5. Payment gateway memproses transaksi eksternal dan mengirimkan pembaruan status seketika ke dalam sistem utama platform.
+
+#### SOP Penanganan Pembayaran Gagal
+1. Sistem menerima respons penolakan atau waktu habis dari titik akhir payment gateway.
+2. Sistem memperbarui antarmuka pengguna dan melabeli status transaksi menjadi Gagal atau Kedaluwarsa.
+3. Akses otomatis menuju produk digital tetap dikunci oleh sistem basis data.
+4. Sistem membangkitkan notifikasi informatif di dasbor pengguna mengenai kegagalan transaksi.
+5. Pengguna diarahkan untuk mengulang proses pembelian dari awal jika ingin melanjutkan transaksi.
+
+#### SOP Permintaan Refund
+1. Pengguna membuat tiket pelaporan kendala melalui pusat bantuan dengan menyertakan nomor pesanan dan bukti kerusakan produk.
+2. Tim dukungan menerima permintaan dan meninjau log transaksi serta riwayat akses unduhan pengguna.
+3. Tim melakukan investigasi teknis pada file asal untuk memverifikasi keabsahan klaim kerusakan.
+4. Jika produk dinyatakan rusak dan melanggar spesifikasi awal, tim meneruskan persetujuan ke divisi keuangan.
+5. Proses pengembalian dana dieksekusi secara manual ke rekening asal pengguna sesuai dengan jadwal operasional prosedur.
+
+#### SOP Akses Produk Digital
+1. Sistem basis data mendeteksi perubahan status pesanan pengguna menjadi Berhasil.
+2. Sistem mengeksekusi fungsi pencabutan kunci akses produk digital secara otomatis.
+3. Sistem menautkan berkas produk atau saluran streaming langsung ke dalam riwayat pembelian akun pengguna.
+4. Sistem mengirimkan faktur elektronik dan pemberitahuan akses ke email terdaftar.
+5. Pengguna menggunakan tautan di dalam dasbor untuk mengkonsumsi atau menyimpan produk digital ke perangkat lokal.
+
+### PERTANYAAN YANG SERING DIAJUKAN (FAQ)
+
+Apa fungsi payment gateway dalam platform ini?
+Payment gateway adalah fitur integrasi yang berfungsi memproses pembayaran Anda secara otomatis, aman, dan seketika. Sistem ini memastikan Anda tidak perlu melakukan konfirmasi transfer manual, karena transaksi akan divalidasi sistem dan produk dapat langsung Anda akses saat itu juga.
+
+Berapa kisaran harga produk digital di sini?
+Harga sangat bervariasi bergantung pada skala dan kategori produk digital. Harga terendah seperti AI Prompt mulai dari Rp25.000, hingga Source Code kompleks yang dapat mencapai Rp1.500.000. Detail harga pasti selalu tertera transparan pada masing-masing halaman produk.
+
+Bagaimana alur proses pembayaran yang harus saya lakukan?
+Setelah Anda memilih produk dan masuk ke menu checkout, silakan pilih metode pembayaran digital yang tersedia. Layar payment gateway akan memunculkan kode bayar atau nomor virtual akun. Anda hanya perlu mentransfer dana sesuai instruksi, lalu sistem akan memproses sisanya secara otomatis.
+
+Bagaimana cara saya mengakses produk setelah pembayaran berhasil?
+Akses distribusi produk berjalan otomatis. Segera setelah payment gateway mengubah status transaksi Anda menjadi Berhasil, file atau produk dapat langsung Anda temukan di menu riwayat pembelian pada dasbor akun Anda untuk diunduh atau digunakan.
+
+Apakah saya dapat mengajukan refund untuk produk digital?
+Karena produk digital dapat langsung disalin setelah akses dibuka, kebijakan refund tidak dapat dilakukan untuk transaksi normal. Pengecualian refund hanya berlaku jika terdapat kerusakan fatal pada spesifikasi produk yang telah divalidasi oleh tim teknis kami. Kami menghimbau Anda membaca deskripsi produk dengan cermat sebelum membeli.
